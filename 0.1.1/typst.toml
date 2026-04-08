@@ -1,0 +1,23 @@
+[package]
+name = "arkona"
+version = "0.1.1"
+entrypoint = "template.typ"
+authors = ["Jan Kubów"]
+license = "MIT"
+description = "A simple template based on arkheon template"
+repository = "https://github.com/kyloof/arkona"
+keywords = [
+  "arXiv",
+  "NeurIPS",
+  "computer science",
+  "machine learning",
+  "deep learning"
+]
+categories = ["paper"]
+disciplines = ["engineering", "computer-science"]
+exclude = []
+
+[template]
+path = "template"
+entrypoint = "main.typ"
+thumbnail = "example.png"
