@@ -1,6 +1,6 @@
 [package]
 name = "arkona"
-version = "0.1.1"
+version = "0.2.1"
 entrypoint = "template.typ"
 authors = ["Jan Kubów"]
 license = "MIT"
